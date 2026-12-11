@@ -1,0 +1,10 @@
+Tools/
+*.exe
+*.dll
+*.msi
+*.zip
+*.log
+*.clixml
+*.download
+Cache/
+Backup/
